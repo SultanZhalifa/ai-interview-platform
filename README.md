@@ -1,3 +1,7 @@
+> **About this fork.** This is my work on a Product Engineer case study. The original code is by [rakamindev](https://github.com/rakamindev/ai-interview-platform), and `main` is kept as I received it.
+>
+> My changes are on [`feat/candidate-assessment-revamp`](https://github.com/SultanZhalifa/ai-interview-platform/tree/feat/candidate-assessment-revamp): tenant scoping on the portfolio endpoints, credentials and candidate data filtered from the logs, fit/gap reports that generate one at a time and mark unmeasured skills as not assessed, plus RSpec and Vitest suites with CI. The write-up is in [`assessment/`](https://github.com/SultanZhalifa/ai-interview-platform/tree/feat/candidate-assessment-revamp/assessment).
+
 # The Product
 Please refer to https://github.com/rakamindev/ai-interview-platform/wiki for initial product specification
 
